@@ -12,3 +12,10 @@ This repository currently contains a `Selection` folder within which you can fin
 2. SelectionTools subdirectory within each selection `tool` should be placed.
 3. The SelectionExample_tool.cc example, which given tracks and showers from a slice selects the slice if there is a multiplicity given then a fhicl-specified value.
 4. A test fhicl file: `neutrinoselection.fcl`
+
+ToDo items:
+
+0. Implement analysis TTree format/storing.
+1. Implement backtracking.
+2. Come to a consensus on what the unit to be passed to the SelectionTool is (event, slice, PFP...)
+3. Combine software tools for flash-matching, shower-reco, track-fitting, etc...
