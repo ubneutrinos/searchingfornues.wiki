@@ -1,4 +1,10 @@
-MCC9 [November] flash-matching PMT-by-PMT calibration settings:
+### MCC9 [November] flash-matching PMT-by-PMT calibration settings:
+
+Note: the SPE response in data is different then MC due to a simulation bug which causes the SPE area to be ~90 ADC vs. 120. See DocDB 20425.
+
+The charge to PE, computed from first principle for the simulation (and used in all studies below) is:
+
+    ChargeToNPhotonsTrack: 164. # 240 e-/ADC x 23.6/1e6 MeV/e- x 29,000 gamma/MeV = 164.  [*1.22 = 208] 
 
 1. on-beam MC [tested on nues from bnb nue only sample]
 
