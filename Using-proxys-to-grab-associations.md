@@ -23,3 +23,15 @@ selection::ProxyPfpColl_t const& pfp_proxy = proxy::getCollection<std::vector<re
                                              e,fPFPproducer,
                                              proxy::withAssociated<recob::Track>(fTRKproducer));
 ```
+
+With this, one can grab the associations as follows:
+
+```c++
+for (const ProxyPFPElem_t& pfp_pxy : pfp_proxy) {
+    const auto& tracks = pfp_pxy.get<recob::Track>(); // this returns a vector of track pointers associated to the pfp
+    for (size_t t=0; t < tracks.size(); t++) {
+        auto trk = tracks.at(0);
+        std::cout << "This track has length : " << trk->Length() << std::endl;
+    }
+}
+```
