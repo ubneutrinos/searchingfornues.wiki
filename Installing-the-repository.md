@@ -2,7 +2,7 @@ Currently working off of branch `proxy-test`.
 
 ```
 source /grid/fermiapp/products/uboone/setup_uboone.sh
-setup uboonecode v08_00_00_07
+setup uboonecode v08_00_00_07 -q e17:prof
 mkdir /uboone/app/users/$USER/searchingfornues
 cd /uboone/app/users/$USER/searchingfornues
 mrb newDev
