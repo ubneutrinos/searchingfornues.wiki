@@ -19,8 +19,8 @@ Go to `/srcs/ubana/ubana/` and add to the `CMakeLists.txt` file the following li
 
 Then:
 ```
-cd /uboone/app/users/$USER/searchingfornues/build_slf6.x86_64/
-mrb setenv
+cd $MRB_BUILDDIR
+mrbsetenv
 mrb i -j
 mrbslp
 ```
