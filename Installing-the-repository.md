@@ -8,7 +8,7 @@ cd /uboone/app/users/$USER/searchingfornues
 mrb newDev
 source localProducts_larsoft_v08_05_00_04_e17_prof/setup
 cd srcs
-mrb g uboonecode
+mrb g ubana
 git checkout v08_00_00_07
 cd ubana/ubana
 git clone https://github.com/ubneutrinos/searchingfornues
