@@ -1,7 +1,7 @@
 Stores:
 
 flash-matching chi2 for neutrino slice [`_neutrino_score`].
-flash-matching chi2 for best (lowest chi2) muon-like slice (pdg == 13) ['_obvious_flashmatch_score'].
+flash-matching chi2 for best (lowest chi2) muon-like slice (pdg == 13) [`_obvious_flashmatch_score`].
 whether the best muon-like slice (with lowest chi2) is tagged as an obvious cosmic [`_obvious_cosmic`].
 
 ```c++
