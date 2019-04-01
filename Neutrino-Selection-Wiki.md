@@ -2,10 +2,14 @@ Currently this repository is meant to live in `ubana`. Instructions for installi
 
 This repository currently contains a `Selection` folder within which you can find:
 
-1. NeutrinoSelection_module.cc : the analyzer module currently acting as a skeleton for loading pandora candidate slices and running the selection tool.
-2. SelectionTools subdirectory within each selection `tool` should be placed.
-3. The SelectionExample_tool.cc example, which given tracks and showers from a slice selects the slice if there is a multiplicity given then a fhicl-specified value.
-4. A test fhicl file: `neutrinoselection.fcl`
+1. NeutrinoSelectionFilter_module.cc : the filter module currently acting as a skeleton for loading pandora candidate slices and running the selection tool.
+2. SelectionTools subdirectory where each selection `tool` should be placed.
+3. AnalysisTools subdirectory where each analysis `tool` should be placed.
+4. job subdirectory with fhicl module / tool setups and default run fhicl files.
+
+### List of `AnalysisTools` and their documentation:
+
+1. [ObviousCosmicFlashMatching_tool](https://github.com/ubneutrinos/searchingfornues/wiki/ObviousCosmicFlashMatching_tool)
 
 ToDo items:
 
