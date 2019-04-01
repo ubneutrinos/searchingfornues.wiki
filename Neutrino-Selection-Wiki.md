@@ -6,6 +6,8 @@ The repository can be checked out within the `srcs/ubana/ubana` repository via:
 
 Note that the `CMakeFilesList.txt` file should be modified to include `add_subdirectory(searchingfornues)`.
 
+Instructions for installing the repository are available on the wiki pag [Installing the repository](https://github.com/ubneutrinos/searchingfornues/wiki/Installing-the-repository).
+
 This repository currently contains a `Selection` folder within which you can find:
 
 1. NeutrinoSelection_module.cc : the analyzer module currently acting as a skeleton for loading pandora candidate slices and running the selection tool.
