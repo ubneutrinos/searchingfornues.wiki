@@ -1,12 +1,4 @@
-Currently this repository is meant to live in `ubana`.
-It was built setting up `uboonecode v08_00_00 -q e17:prof` and checking out the `v08_00_00` branch of `ubana`.
-The repository can be checked out within the `srcs/ubana/ubana` repository via:
-
-    git clone https://github.com/ubneutrinos/searchingfornues
-
-Note that the `CMakeFilesList.txt` file should be modified to include `add_subdirectory(searchingfornues)`.
-
-Instructions for installing the repository are available on the wiki pag [Installing the repository](https://github.com/ubneutrinos/searchingfornues/wiki/Installing-the-repository).
+Currently this repository is meant to live in `ubana`. Instructions for installing the repository are available on the wiki page [Installing the repository](https://github.com/ubneutrinos/searchingfornues/wiki/Installing-the-repository).
 
 This repository currently contains a `Selection` folder within which you can find:
 
