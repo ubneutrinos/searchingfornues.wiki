@@ -9,6 +9,8 @@ This repository currently contains a `Selection` folder within which you can fin
 3. AnalysisTools subdirectory where each analysis `tool` should be placed.
 4. job subdirectory with fhicl module / tool setups and default run fhicl files.
 
+The `NeutrinoSelectionFilter_module.cc` filter manages the analysis and selection. 
+
 ### List of `AnalysisTools` and their documentation:
 
 1. DefaultAnalysis_tool
@@ -16,7 +18,7 @@ This repository currently contains a `Selection` folder within which you can fin
 
 ### List of `SelectionTools` and their documentation:
 
-ToDo items:
+DDD To-Do items:
 
 0. Implement analysis TTree format/storing.
 1. Add completeness / purity for slice w/ backtracking.
