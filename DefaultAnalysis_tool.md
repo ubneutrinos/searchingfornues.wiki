@@ -1,6 +1,6 @@
 This tool saves basic event level information, including truth. Below this information is presented:
 
-```
+```c++
     // neutrino vertx (reco)                                                                                                                                                                                       
     float _nu_vtx_x, _nu_vtx_y, _nu_vtx_z;
     // neutrino vertex SCE position corrections (reco)                                                                                                                                                             
