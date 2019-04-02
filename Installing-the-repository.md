@@ -13,7 +13,6 @@ git checkout v08_00_00_09
 cd ubana/ubana
 git clone https://github.com/ubneutrinos/searchingfornues
 cd searchingfornues
-git checkout proxy-test
 ```
 Go to `/srcs/ubana/ubana/` and add to the `CMakeLists.txt` file the following line: `add_subdirectory(searchingfornues)` at the end of the file.
 
