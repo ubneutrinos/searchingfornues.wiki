@@ -11,6 +11,8 @@ This repository currently contains a `Selection` folder within which you can fin
 
 The `NeutrinoSelectionFilter_module.cc` filter manages the analysis and selection. A vector of `AnalysisTools` can be configured to run. Each  It runs on each event and identifies, if present, the candidate neutrino slice reconstructed by pandora + flash-matching. 
 
+A TTree (`_tree`) is produced by this module
+
 ### List of `AnalysisTools` and their documentation:
 
 1. [DefaultAnalysis_tool](https://github.com/ubneutrinos/searchingfornues/wiki/DefaultAnalysis_tool) is always run and is responsible for filling basic event-level information and truth-level information (when running on MC) which can be used to perform efficiency / purity studies and background classifications. The Wiki page for this tool describes the variables stored in the output TTree in this tool and how to use them.
