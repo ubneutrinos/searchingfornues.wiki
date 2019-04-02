@@ -15,19 +15,19 @@ The integral of the `pot` variable for the entire sample reflects the POT in the
 (2) Off-beam DATA:
 
 ```
--bash-4.1$ python /uboone/app/users/zarko/getDataInfo.py -d data_extbnb_mcc9.0_csu_run1_reco2
+-bash-4.1$ python /uboone/app/users/zarko/getDataInfo.py -d data_extbnb_mcc9.0_csu_run1_reco2 -v2
 Definition data_extbnb_mcc9.0_csu_run1_reco2 contains 15601 files
            EXT         Gate2        E1DCNT        tor860        tor875   E1DCNT_wcut   tor860_wcut   tor875_wcut
-    16690466.0    26999084.0    27135331.0     1.145e+20     1.143e+20    23144618.0     1.052e+20     1.051e+20
+    16690466.0    26999084.0    27135331.0     1.145e+20     1.143e+20    24938617.0     1.132e+20      1.13e+20
 ```
 
 (3) On-beam DATA:
 
 ```
--bash-4.1$ python /uboone/app/users/zarko/getDataInfo.py -d data_bnb_optfilter_C1_5e19_v08_00_00_09_reco2
+-bash-4.1$ python /uboone/app/users/zarko/getDataInfo.py -d data_bnb_optfilter_C1_5e19_v08_00_00_09_reco2 -v2
 Definition data_bnb_optfilter_C1_5e19_v08_00_00_09_reco2 contains 14893 files
            EXT         Gate2        E1DCNT        tor860        tor875   E1DCNT_wcut   tor860_wcut   tor875_wcut
-     6305838.0    12396273.0    12401519.0     5.293e+19     5.287e+19    11806337.0     5.291e+19     5.285e+19
+     6305838.0    12396273.0    12401519.0     5.293e+19     5.287e+19    11681542.0     5.236e+19      5.23e+19
 ```
 
 EXT off-beam should be scaled to BNB on-beam based on the variable `E1DCNT_wcut`. E.g. 11806337/23144618 = 0.510
