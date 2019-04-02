@@ -13,14 +13,17 @@ The `NeutrinoSelectionFilter_module.cc` filter manages the analysis and selectio
 
 ### List of `AnalysisTools` and their documentation:
 
-1. Pi0Selection_tool. Currently under development.
-
 1. DefaultAnalysis_tool is always run and is responsible for filling basic event-level information and truth-level information (when running on MC) which can be used to perform efficiency / purity studies and background classifications. The Wiki page for this tool describes the variables stored in the output TTree in this tool and how to use them.
 2. [ObviousCosmicFlashMatching_tool](https://github.com/ubneutrinos/searchingfornues/wiki/ObviousCosmicFlashMatching_tool). This tool is under development.
 
 ### List of `SelectionTools` and their documentation:
 
-DDD To-Do items:
+1. EmptySelection_tool. Does absolutely nothing. Run it if all you are interested is default selection information from the pandora + flash-matching neutrino selection.
+2. Pi0Selection_tool. Currently under development.
+
+### Mantained fhicl files.
+
+### To-Do items:
 
 0. Implement analysis TTree format/storing.
 1. Add completeness / purity for slice w/ backtracking.
