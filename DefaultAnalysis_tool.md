@@ -28,4 +28,11 @@ This tool saves basic event level information, including truth. Below this infor
     int   _npion;                    // how many pions are there?                                                                                                                                                  
     int   _pion;                     // is there a final-state charged pion from the neutrino? [1=yes 0=no]                                                                                                        
     float _pion_e, _pion_p, _pion_c; // energy, purity, completeness. 
+    // number of slices in the event                                                                                                                                                                               
+    int _nslice;
+    int _crtveto; // is the event vetoed by the CRT Veto?                                                                                                                                                          
+    float _crthitpe; // pe associated to CRT hit   
+    float _lep_e;                 // lepton energy (if one exists) [GeV]                                                                                                                                           
+    int  _pass;                   // does the slice pass the selection                                                                                                                                             
+    float _xtimeoffset, _xsceoffset, _ysceoffset, _zsceoffset; // offsets for generation time and SCE     
 ```
