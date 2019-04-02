@@ -5,16 +5,18 @@ Currently this repository is meant to live in `ubana`. Instructions for installi
 This repository currently contains a `Selection` folder within which you can find:
 
 1. NeutrinoSelectionFilter_module.cc : the filter module currently acting as a skeleton for loading pandora candidate slices and running the selection tool.
-2. SelectionTools subdirectory where each selection `tool` should be placed.
-3. AnalysisTools subdirectory where each analysis `tool` should be placed.
+2. SelectionTools subdirectory where each selection `tool` should be placed. SelectionTools are run once for each candidate neutrino slice in an event. A single SelectionTool can be configured at run time.
+3. AnalysisTools subdirectory where each analysis `tool` should be placed. AnalysisTools are run once per event, and once per candidate neutrino slice. A vector of multiple AnalysisTools can be configured at run time.
 4. job subdirectory with fhicl module / tool setups and default run fhicl files.
 
-The `NeutrinoSelectionFilter_module.cc` filter manages the analysis and selection. 
+The `NeutrinoSelectionFilter_module.cc` filter manages the analysis and selection. A vector of `AnalysisTools` can be configured to run. Each  It runs on each event and identifies, if present, the candidate neutrino slice reconstructed by pandora + flash-matching. 
 
 ### List of `AnalysisTools` and their documentation:
 
-1. DefaultAnalysis_tool
-2. [ObviousCosmicFlashMatching_tool](https://github.com/ubneutrinos/searchingfornues/wiki/ObviousCosmicFlashMatching_tool)
+1. Pi0Selection_tool. Currently under development.
+
+1. DefaultAnalysis_tool is always run and is responsible for filling basic event-level information and truth-level information (when running on MC) which can be used to perform efficiency / purity studies and background classifications. The Wiki page for this tool describes the variables stored in the output TTree in this tool and how to use them.
+2. [ObviousCosmicFlashMatching_tool](https://github.com/ubneutrinos/searchingfornues/wiki/ObviousCosmicFlashMatching_tool). This tool is under development.
 
 ### List of `SelectionTools` and their documentation:
 
