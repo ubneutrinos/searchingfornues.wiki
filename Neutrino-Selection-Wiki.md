@@ -23,6 +23,7 @@ A TTree (`_tree`) is produced by this module
 1. EmptySelection_tool. Does absolutely nothing. Run it if all you are interested is default selection information from the pandora + flash-matching neutrino selection.
 2. Pi0Selection_tool. Currently under development.
 3. [ContainmentSelection_tool](https://github.com/ubneutrinos/searchingfornues/wiki/ContainmentSelecton_tool): require containment of vertex and associated track start/end points. Allows to specify fiducialization.
+4. [ShowerSelection_tool](https://github.com/ubneutrinos/searchingfornues/wiki/ShowerSelection_tool): pick the highest energy shower in the event, applying a treshold on trackscore for shower-like PFP determination.
 
 ### Mantained fhicl files.
 
