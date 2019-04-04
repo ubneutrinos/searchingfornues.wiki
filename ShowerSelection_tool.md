@@ -9,3 +9,12 @@ _tree->Branch("_shr_energy",&_shr_energy,"shr_energy/F");
 _tree->Branch("_shr_dedx"  ,&_shr_dedx  ,"shr_dedx/F"  );
 _tree->Branch("_shr_dist" ,&_shr_dist ,"shr_dist/F" );
 ```
+
+Example configuration:
+
+```
+physics.filters.nuselection.SelectionTool: {
+    tool_type: "ShowerSelection"
+    trkshrscore: 0.9
+    }
+```
