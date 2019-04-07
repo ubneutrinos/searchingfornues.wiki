@@ -41,6 +41,12 @@ MC overlay should be scaled to match the field under the on-beam variable `tor87
 * off-beam data: `data_extbnb_mcc9.0_csu_run1_reco2` scaling = 0.468
 * overlay MC: `prodgenie_bnb_nu_uboone_overlay_mcc9_postCSU_v08_00_00_10_run1_reco2` scaling = 0.328
 
+(2) uboonecode v08_00_00_12:
+
+* on-beam data: `data_bnb_optfilter_C1_5e19_goodruns_v08_00_00_12_reco2` POT : 4.547e+19 / trig : 35111610. scaling = 1. 
+* off-beam data: `data_extbnb_mcc9.0_v08_00_00_12_run1_reco2` : 1.578e+20 POT / trig : 10096723. scaling = 0.287
+* overlay MC: `prodgenie_bnb_nu_uboone_overlay_mcc9_postCSU_v08_00_00_12_run1_reco2` POT : 11.31 E19 scaling = 0.402
+
 ### Plotting example for POT normalization of histograms in python:
 
 For an example of how to POT scale in jupyter / matplotlib, see this [example](https://github.com/davidc1/Documentation/blob/master/POTnormalization.ipynb) notebook.
