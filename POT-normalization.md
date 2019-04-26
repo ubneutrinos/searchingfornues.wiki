@@ -53,7 +53,7 @@ For an example of how to POT scale in jupyter / matplotlib, see this [example]
 (https://github.com/davidc1/Documentation/blob/master/POTnormalization.ipynb) notebook.
 
 ### Script to write a run/subrun txt file to feed to the POT counting tool ###
-This script creates a txt file with a the run/subrun list.
+This Python script creates a txt file with a the run/subrun list.
 ```
 import uproot
 
