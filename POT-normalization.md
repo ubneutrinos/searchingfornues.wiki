@@ -55,18 +55,3 @@ MC overlay should be scaled to match the field under the on-beam variable `tor87
 
 For an example of how to POT scale in jupyter / matplotlib, see this [example]
 (https://github.com/davidc1/Documentation/blob/master/POTnormalization.ipynb) notebook.
-
-### Script to write a run/subrun txt file to feed to the POT counting tool ###
-This Python script creates a txt file with a the run/subrun list.
-```python
-import uproot
-
-folder = "nuselection"
-tree = "SubRun"
-filename = "namefile.root"
-subrun_tree = uproot.open(filename)[folder][tree]
-df = subrun_tree.pandas.df(["run", "subRun"])
-df.to_csv(r'run_subrun.txt', header=None, index=None, sep=' ')
-```
-Then, you can feed this list to the POT counting tool with:
-`/uboone/app/users/zarko/getDataInfo.py -v 2 --run-subrun-list run_subrun.txt`
