@@ -54,7 +54,7 @@ For an example of how to POT scale in jupyter / matplotlib, see this [example]
 
 ### Script to write a run/subrun txt file to feed to the POT counting tool ###
 This Python script creates a txt file with a the run/subrun list.
-```
+```python
 import uproot
 
 folder = "nuselection"
