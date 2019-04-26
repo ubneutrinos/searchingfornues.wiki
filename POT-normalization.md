@@ -1,3 +1,7 @@
+### POT counting tool ###
+Jupyter notebook and brief instructions are available here: https://github.com/soleti/lee_mcc9/blob/master/POT%20counting.ipynb
+
+
 ### [POT counting - DocDB 20716](https://microboone-docdb.fnal.gov/cgi-bin/private/RetrieveFile?docid=20716&filename=JanuaryTutorials_POTcounting_22_01_19.pdf&version=1)
 
 (1) Overlay MC: the output NTuple from the `NeutrinoSelectionFilter_module` contains a TTree `nuselection/SubRun` which contains:
