@@ -10,6 +10,7 @@ Samples [v12]:
 NTuples: `/uboone/data/users/davidc/searchingfornues/v08_00_00_12/0509/`
 
 1. BNB (data)  : `data_bnb_optfilter_C1_5e19_goodruns_v08_00_00_12_reco2.root` 
+               : XX POT. XX Scaling.
 2. EXT (data)  : `data_extbnb_mcc9.0_v08_00_00_12_run1_reco2.root`
 3. nue (MC)    : `prodgenie_bnb_intrinsic_nue_uboone_overlay_mcc9_TESTv12_C1_reco2.root` 
 4. numu (MC)   : `prodgenie_bnb_nu_uboone_overlay_mcc9_postCSU_v08_00_00_12_run1_reco2.root`
