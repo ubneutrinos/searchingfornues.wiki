@@ -1,10 +1,11 @@
-Goals:
+Goals [please edit/add]:
 
 * MCC9.0 overlay gains.
 * ACPT integration in `SliceId` tool.
 * Persist Chi2 score in event. 
 * Pi0 rejection likelihood.
 * Truth level v13 vs. v12 nue comparison. How is our nue central value changing?
+* Run1 vs. Run3 pre-selection status w/ and w/o CRT tools.
 
 Samples [v12]:
 
