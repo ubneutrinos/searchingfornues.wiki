@@ -11,7 +11,7 @@ cd srcs
 mrb g ubana
 cd ubana
 git checkout v08_00_00_13
-cd ubana/ubana
+cd ubana
 git clone https://github.com/ubneutrinos/searchingfornues
 cd searchingfornues
 ```
