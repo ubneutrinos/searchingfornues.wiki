@@ -5,7 +5,7 @@ Goals [please edit/add]:
 * Persist Chi2 score in event. 
 * Pi0 rejection likelihood.
 * Truth level v13 vs. v12 nue comparison. How is our nue central value changing?
-* Run1 vs. Run3 pre-selection status w/ and w/o CRT tools.
+* Run1 vs. Run3 numu and nue selection status w/ and w/o CRT tools.
 
 Samples [v12]:
 
