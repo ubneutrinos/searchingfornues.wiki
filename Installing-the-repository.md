@@ -9,6 +9,7 @@ mrb newDev
 source localProducts_larsoft_v08_05_00_06_e17_prof/setup
 cd srcs
 mrb g ubana
+cd ubana
 git checkout v08_00_00_13
 cd ubana/ubana
 git clone https://github.com/ubneutrinos/searchingfornues
