@@ -6,7 +6,7 @@ setup uboonecode v08_00_00_13 -q e17:prof
 mkdir /uboone/app/users/$USER/searchingfornues
 cd /uboone/app/users/$USER/searchingfornues
 mrb newDev
-source localProducts_larsoft_v08_05_00_04_e17_prof/setup
+source localProducts_larsoft_v08_05_00_06_e17_prof/setup
 cd srcs
 mrb g ubana
 git checkout v08_00_00_13
