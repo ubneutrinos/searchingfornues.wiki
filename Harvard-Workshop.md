@@ -1,6 +1,6 @@
 Goals [please edit/add]:
 
-* MCC9.0 overlay gains.
+* MCC9.0 overlay gains. Preliminary: [220,242,238] e-/ADC on U,V,Y planes respectively. U plane suspiciously low...
 * ACPT integration in `SliceId` tool.
 * Persist Chi2 score in event. 
 * Pi0 rejection likelihood.
