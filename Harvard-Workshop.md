@@ -4,6 +4,7 @@ Goals:
 * ACPT integration in `SliceId` tool.
 * Persist Chi2 score in event. 
 * Pi0 rejection likelihood.
+* Truth level v13 vs. v12 nue comparison. How is our nue central value changing?
 
 Samples [v12]:
 
@@ -25,6 +26,16 @@ POT scaling:
 5. NC pi0 (MC) :  POT: XX Scaling : XX
 6. dirt (MC)   :  POT: XX Scaling : XX
 
-Samples [v12]:
+Samples [v13]:
 
 NTuples: `/uboone/data/users/davidc/searchingfornues/v08_00_00_13/0512`
+
+1. BNB (data)  : `data_bnb_optfilter_C1_5e19_goodruns_mcc9.0_new_reco2.root` 
+2. EXT (data)  : `data_extbnb_mcc9.0_v08_00_00_13_new_run1_reco2.root`
+3. nue (MC)    : `prodgenie_bnb_intrinsic_nue_uboone_overlay_mcc9.0_C1_reco2.root` 
+
+POT scaling:
+
+1. BNB (data)  :  POT: XX Scaling : XX
+2. EXT (data)  :  POT: XX Scaling : XX
+3. numu (MC)   :  POT: XX Scaling : XX
