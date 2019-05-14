@@ -7,6 +7,9 @@ Goals [please edit/add]:
 * Truth level v13 vs. v12 nue comparison. How is our nue central value changing?
 * Run1 vs. Run3 numu and nue selection status w/ and w/o CRT tools.
 * Implement MC -> RECO offset function [and vice-versa] in `CommonDef` directory.
+* Understand if shower starting point from the trackfitter is a useful piece of information
+* Resurrect the Likelihood ratio test for the dE/dx 
+
 
 Samples [v12]:
 
