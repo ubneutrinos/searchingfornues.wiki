@@ -26,13 +26,16 @@
   float _vtx_x, _vtx_y, _vtx_z; // neutrino interaction vertex coordinates [cm]
   float _vtx_t; // neutrino generation time
 
-  int _pass;                                                 // does the slice pass the selection
+  // does the slice pass the selection
+  int _pass;                                                
 
   // SCE and G4 generation time offsets for truth neutrino vertex [cm].
   float _xtimeoffset, _xsceoffset, _ysceoffset, _zsceoffset; // offsets for generation time and SCE
 
-  bool _isVtxInActive;          // true if neutrino in active volume, 0 < x < 256 -116 < y < 116;  0 < z <  1036
-  bool _isVtxInFiducial; // true if neutrino in fiducial volume
+  // true if neutrino in active volume, 0 < x < 256 -116 < y < 116;  0 < z <  1036
+  bool _isVtxInActive;  
+  // true if neutrino in fiducial volume [10 cm]       
+  bool _isVtxInFiducial; 
 
   // RECONSTRUCTION
 
