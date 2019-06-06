@@ -12,6 +12,7 @@
 * consistency of nu energy default with CCQE (other methods?)
 * pi0 BDT
 * veto or categorize differently events with >1 shower?
+* which cuts can be relaxed when we start using the CRT for cosmic rejection?
 
 ## Fitting
 
