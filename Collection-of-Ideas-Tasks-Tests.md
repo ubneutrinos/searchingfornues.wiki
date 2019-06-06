@@ -3,6 +3,7 @@
 * shower merging
 * tune shower score
 * 3-plane dEdx and PID
+* check consistency of shower properties from track and shower fit (start point, number of rejected hits, etc.)
 
 ## Selection
 
