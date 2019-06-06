@@ -8,7 +8,7 @@
 ## Selection
 
 * consistency of proton range-based and calo-based energy
-** can be very loose, avoid dramatic reconstruction failures
+* *  can be very loose, avoid dramatic reconstruction failures
 * consistency of nu energy default with CCQE (other methods?)
 * pi0 BDT
 * veto or categorize differently events with >1 shower?
