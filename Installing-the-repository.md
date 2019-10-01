@@ -19,7 +19,7 @@ cd srcs/
 mrb g -t UBOONE_SUITE_v08_00_00_25 ubana
 cd ubana/ubana
 rm -rf searchingfornues
-git clone git@github.com:ubneutrinos/searchingfornues.git
+git clone https://github.com/ubneutrinos/searchingfornues #or git@github.com:ubneutrinos/searchingfornues.git
 cd searchingfornues/
 git checkout -b develop -t origin/develop
 cd $MRB_BUILDDIR
