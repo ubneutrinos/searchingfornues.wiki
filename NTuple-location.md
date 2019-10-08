@@ -1,12 +1,22 @@
 Current samples produced on v16 [MCC9.1] files using `searchingfornues` `v08_00_00_25` from `develop` with the `cc0pinp` SelectionTool can be found at:
 `/uboone/data/users/davidc/searchingfornues/v08_00_00_25/cc0pinp/1005`
 
-POT count for these samples:
+POT count for Run1 samples:
 ```
-data POT : 1.860000 E19
-Off 2 On scaling : 0.355353
-MC  2 On scaling : 0.035142
-NC  2 On scaling : 0.021023
-NUE 2 On scaling : 0.000261
-DRT 2 On scaling : 0.145774
+data POT : 1.860000 E19 file: data_bnb_optfilter_C1_5e19_goodruns_mcc9.1_reco2.root
+Off 2 On scaling : 0.355353 file: data_extbnb_mcc9.1_v08_00_00_16_run1_reco2.root
+MC  2 On scaling : 0.035142 file: prodgenie_bnb_nu_uboone_overlay_mcc9.1_run1_reco2.root
+NC  2 On scaling : 0.021023 file: prodgenie_nc_pi0_uboone_overlay-v08_00_00_16_run1_reco2.root
+NUE 2 On scaling : 0.000261 file: prodgenie_bnb_intrinsic_nue_uboone_overlay_mcc9.1_run1_reco2.root
+DRT 2 On scaling : 0.145774 file: prodgenie_bnb_dirt_overlay_run1_mcc9.1_v08_00_00_16_reco2.root
 ```
+
+POT count for Run3 samples:
+```
+data POT : 0.905500 E19 file: data_bnb_optfilter_G1_1e19_mcc9.1_reco2.root
+Off 2 On scaling : 0.072243 file: data_extbnb_mcc9.1_v08_00_00_16_18_run3_G_reco2.root
+MC  2 On scaling : 0.008219 file: prodgenie_bnb_nu_uboone_overlay_mcc9.1_run3_G_reco2.root
+NUE 2 On scaling : 0.000098 file: prodgenie_bnb_intrinsic_nue_uboone_overlay_mcc9.1_run3_G_reco2.root
+DRT 2 On scaling : 0.057910 file: prodgenie_bnb_dirt_overlay_run3_mcc9.1_v08_00_00_18_G_reco2.root
+```
+
