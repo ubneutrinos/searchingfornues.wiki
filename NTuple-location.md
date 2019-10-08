@@ -20,3 +20,11 @@ NUE 2 On scaling : 0.000098 file: prodgenie_bnb_intrinsic_nue_uboone_overlay_mcc
 DRT 2 On scaling : 0.057910 file: prodgenie_bnb_dirt_overlay_run3_mcc9.1_v08_00_00_18_G_reco2.root
 ```
 
+POT count for Run1 Coarse CCInclusive samples:
+```
+data POT : 6.811000 E19 file: prod_bnb_optfilter_coarseccinclusivefilter_reco2_C1.root
+Off 2 On scaling : 0.549917 file: prod_extbnb_optfilter_coarseccinclusivefilter_reco2_C1.root
+MC  2 On scaling : 0.637109 file: prodgenie_bnb_nu_uboone_overlay_mcc9.1_run1_coarseccinclusivefilter_reco2.root
+DRT 2 On scaling : 3.676741 file: prodgenie_bnb_dirt_overlay_run1_mcc9.1_v08_00_00_16_coarseccinclusivefilter_reco2.root
+```
+
