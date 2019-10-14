@@ -22,6 +22,8 @@ NUE 2 On scaling : 0.000055 file: prodgenie_bnb_intrinsic_nue_uboone_overlay_mcc
 DRT 2 On scaling : 0.0218   file: prodgenie_bnb_dirt_overlay_run3_mcc9.1_v08_00_00_18_G_reco2.root
 ```
 
+`/uboone/data/users/davidc/searchingfornues/v08_00_00_25/cc0pinp/1005/` for CoarseCC
+
 POT count for Run1 Coarse CCInclusive samples:
 ```
 data POT : 6.811000 E19 file: prod_bnb_optfilter_coarseccinclusivefilter_reco2_C1.root
