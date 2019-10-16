@@ -11,7 +11,7 @@ NC  2 On scaling : 0.021023 file: prodgenie_nc_pi0_uboone_overlay-v08_00_00_16_r
 NUE 2 On scaling : 0.000261 file: prodgenie_bnb_intrinsic_nue_uboone_overlay_mcc9.1_run1_reco2.root
 DRT 2 On scaling : 0.145774 file: prodgenie_bnb_dirt_overlay_run1_mcc9.1_v08_00_00_16_reco2.root
 ```
-`/uboone/data/users/davidc/searchingfornues/v08_00_00_25/cc0pinp/1013/` for Run1
+`/uboone/data/users/davidc/searchingfornues/v08_00_00_25/cc0pinp/1013/` for Run3
 
 POT count for Run3 samples:
 ```
