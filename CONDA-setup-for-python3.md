@@ -5,8 +5,8 @@ Instructions from Giuseppe:
 (2) follow the setup below:
 
 ```
-conda create -n mypython3new python=3.7
-conda activate mypython3new
+conda create -n python3LEE python=3.7
+conda activate python3LEE
 conda install scipy
 conda install scikit-learn
 conda install jupyter
