@@ -1,5 +1,23 @@
 Current samples produced on v16 [MCC9.1] files using `searchingfornues` `v08_00_00_25` from `develop` with the `cc0pinp` SelectionTool can be found at:
 
+
+
+### LATEST NTUPLES
+
+`/uboone/data/users/davidc/searchingfornues/v08_00_00_25/cc0pinp/1031/` for Run3
+
+POT count for Run3 samples:
+```
+data POT : 8.975 E18 file: data_bnb_optfilter_G1_1e19_mcc9.1_reco2.root
+Off 2 On scaling : 0.2174 file: data_extbnb_mcc9.1_v08_00_00_16_run1_reco2.root
+MC  [1.02E21] 2 On scaling : 0.0088 file: prodgenie_bnb_nu_uboone_overlay_mcc9.1_v08_00_00_26_filter_run3_reco2_G_reco2.root
+NC  [1.17E21] 2 On scaling : 0.0077 file: prodgenie_nc_pi0_uboone_overlay_mcc9.1_v08_00_00_26_run3_G_reco2.root
+NUE [7.77E22] 2 On scaling : 0.00012 file: prodgenie_bnb_intrinsice_nue_uboone_overlay_mcc9.1_v08_00_00_26_run3_reco2_reco2.root
+DRT [2.98E20] 2 On scaling : 0.030 file: prodgenie_bnb_dirt_overlay_run3_mcc9.1_v08_00_00_18_G_reco2.root
+
+### OLD NTUPLES
+
+
 `/uboone/data/users/davidc/searchingfornues/v08_00_00_25/cc0pinp/1005/` for Run1
 
 POT count for Run1 samples:
