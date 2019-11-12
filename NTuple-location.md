@@ -16,11 +16,11 @@ DRT [3.26E20] 2 On scaling : 0.0173 file: prodgenie_bnb_dirt_overlay_mcc9.1_v08_
 
 POT count for Run1 samples:
 ```
-data POT : 1.025 E19 file: data_bnb_mcc9.1_v08_00_00_25_reco2_C1_beam_good_reco2_5e19.root
-Off 2 On scaling : 0.0060 file: data_extbnb_mcc9.1_v08_00_00_25_reco2_C2_all_reco2.root
-MC  [4.56E20] 2 On scaling : 0.0225 file: prodgenie_bnb_nu_uboone_overlay_mcc9.1_v08_00_00_26_filter_run1_reco2_reco2.root
-NUE [5.29E22] 2 On scaling : 0.000193 file: prodgenie_bnb_intrinsice_nue_uboone_overlay_mcc9.1_v08_00_00_26_run1_reco2_reco2.root
-DRT [3.07E20] 2 On scaling : 0.0334 file: prodgenie_bnb_dirt_overlay_mcc9.1_v08_00_00_26_run1_reco2_reco2.root
+data POT : 3.068 E19 file: data_bnb_mcc9.1_v08_00_00_25_reco2_C1_beam_good_reco2_5e19.root
+Off 2 On scaling : 0.192 file: data_extbnb_mcc9.1_v08_00_00_25_reco2_C2_all_reco2.root
+MC  [4.56E20] 2 On scaling : 0.0673 file: prodgenie_bnb_nu_uboone_overlay_mcc9.1_v08_00_00_26_filter_run1_reco2_reco2.root
+NUE [5.29E22] 2 On scaling : 0.000580 file: prodgenie_bnb_intrinsice_nue_uboone_overlay_mcc9.1_v08_00_00_26_run1_reco2_reco2.root
+DRT [3.07E20] 2 On scaling : 0.0999 file: prodgenie_bnb_dirt_overlay_mcc9.1_v08_00_00_26_run1_reco2_reco2.root
 ```
 
 ### OLD NTUPLES
