@@ -14,13 +14,15 @@ NUE [7.68E22] 2 On scaling : 0.000074 file: prodgenie_bnb_intrinsice_nue_uboone_
 DRT [3.26E20] 2 On scaling : 0.0173 file: prodgenie_bnb_dirt_overlay_mcc9.1_v08_00_00_26_run3_reco2_reco2.root
 ```
 
-POT count for Run1 samples:
+POT count for Run1 samples [v25/26]:
+/uboone/app/users/wvdp/RootTrees/1115/run1
 ```
-data POT : 3.068 E19 file: data_bnb_mcc9.1_v08_00_00_25_reco2_C1_beam_good_reco2_5e19.root
-Off 2 On scaling : 0.192 file: data_extbnb_mcc9.1_v08_00_00_25_reco2_C2_all_reco2.root
-MC  [4.56E20] 2 On scaling : 0.0673 file: prodgenie_bnb_nu_uboone_overlay_mcc9.1_v08_00_00_26_filter_run1_reco2_reco2.root
-NUE [5.29E22] 2 On scaling : 0.000580 file: prodgenie_bnb_intrinsice_nue_uboone_overlay_mcc9.1_v08_00_00_26_run1_reco2_reco2.root
-DRT [3.07E20] 2 On scaling : 0.0999 file: prodgenie_bnb_dirt_overlay_mcc9.1_v08_00_00_26_run1_reco2_reco2.root
+on 	3.9e+19 POT	Scaling: 1	150450 events	 NeutrinoID: 22.8%
+off 	0 POT	Scaling: 0.14	808005 events	 NeutrinoID: 14.1%
+nu 	6.91e+20 POT	Scaling: 0.056	552142 events	 NeutrinoID: 42.8%
+dirt 	2.75e+20 POT	Scaling: 0.14	88560 events	 NeutrinoID: 22.7%
+nue 	5.29e+22 POT	Scaling: 0.00074	89285 events	 NeutrinoID: 79.3%
+nue sample: nueccinc passing Slice ID 	83.08%
 ```
 
 ### OLD NTUPLES
