@@ -3,11 +3,11 @@ Current samples produced on v16 [MCC9.1] files using `searchingfornues` `v08_00_
 ### LATEST NTUPLES
 
 POT count for Run3 samples:
-/uboone/app/users/wvdp/RootTrees/1115/run1_crt
+/uboone/app/users/wvdp/RootTrees/1115/run3_crt
 ```
 Sample Summary: [name, POT, Scaling, Events, SliceID passing rate]
 on 	7.79e+18 POT	Scaling: 1	28259 events	 NeutrinoID: 24.2%
-off 	0 POT	        Scaling: 0.016	1348305 events	 NeutrinoID: 15.7%
+off(G1)	0 POT	        Scaling: 0.016	1348305 events	 NeutrinoID: 15.7%
 nu 	1.04e+21 POT	Scaling: 0.0075	826956 events	 NeutrinoID: 43.5%
 dirt 	3.28e+20 POT	Scaling: 0.024	106035 events	 NeutrinoID: 22.9%
 nue 	7.77e+22 POT	Scaling: 0.0001	130978 events	 NeutrinoID: 80.0%
