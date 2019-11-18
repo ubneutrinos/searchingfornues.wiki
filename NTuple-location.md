@@ -23,6 +23,7 @@ off 	0 POT	        Scaling: 0.14	808005 events	 NeutrinoID: 14.1%
 nu 	6.91e+20 POT	Scaling: 0.056	552142 events	 NeutrinoID: 42.8%
 dirt 	2.75e+20 POT	Scaling: 0.14	88560 events	 NeutrinoID: 22.7%
 nue 	5.29e+22 POT	Scaling: 0.00074	89285 events	 NeutrinoID: 79.3%
+ncpi0   2.31e+21 POT    Scaling: 0.0169 
 nue sample: nueccinc passing Slice ID 	83.08%
 ```
 
