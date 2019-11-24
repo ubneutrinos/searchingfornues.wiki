@@ -26,13 +26,19 @@ nue sample: nueccinc passing Slice ID 	83.08%
 POT count for Run1 samples [v25/26]:
 /uboone/app/users/wvdp/RootTrees/1115/run3
 ```
-on 	3.9e+19 POT	Scaling: 1	150450 events	 NeutrinoID: 22.8%
-off 	0 POT	        Scaling: 0.14	808005 events	 NeutrinoID: 14.1%
-nu 	6.91e+20 POT	Scaling: 0.056	552142 events	 NeutrinoID: 42.8%
-dirt 	2.75e+20 POT	Scaling: 0.14	88560 events	 NeutrinoID: 22.7%
-nue 	5.29e+22 POT	Scaling: 0.00074	89285 events	 NeutrinoID: 79.3%
-ncpi0   2.31e+21 POT    Scaling: 0.0169 
-nue sample: nueccinc passing Slice ID 	83.08%
+off 	0 POT	Scaling: 0.017	1103980 events	 NeutrinoID: 15.7% Duplicated daughters in sample: 21333
+on 	6.78e+18 POT	Scaling: 1	24428 events	 NeutrinoID: 24.3% Duplicated daughters in sample: 466
+dirt 	3.28e+20 POT	Scaling: 0.021	106035 events	 NeutrinoID: 22.9%
+elee_high 	7.6e+22 POT	Scaling: 8.9e-05	18864 events	 NeutrinoID: 75.1%
+elee_high sample: nueccinc passing Slice ID 	78.61%
+elee_low 	6.41e+23 POT	Scaling: 1.1e-05	19780 events	 NeutrinoID: 66.7%
+elee_low sample: nueccinc passing Slice ID 	71.05%
+nu 	1.09e+21 POT	Scaling: 0.0062	870023 events	 NeutrinoID: 43.5%
+nu sample: nueccinc passing Slice ID 	83.48%
+nue 	7.69e+22 POT	Scaling: 8.8e-05	129587 events	 NeutrinoID: 80.0%
+nue sample: nueccinc passing Slice ID 	83.89%
+ncpi0 	2.31e+21 POT	Scaling: 0.0029	88734 events	 NeutrinoID: 42.0% Duplicated daughters in sample: 47
+
 ```
 
 ### OLD NTUPLES
