@@ -3,20 +3,28 @@ Current samples produced on v16 [MCC9.1] files using `searchingfornues` `v08_00_
 ### LATEST NTUPLES
 
 POT count for Run3 samples:
-/uboone/app/users/wvdp/RootTrees/1115/run3_crt
+/uboone/app/users/wvdp/RootTrees/1123/run1
 ```
 Sample Summary: [name, POT, Scaling, Events, SliceID passing rate]
-on 	7.79e+18 POT	Scaling: 1	28259 events	 NeutrinoID: 24.2%
-off(G1)	0 POT	        Scaling: 0.016	1348305 events	 NeutrinoID: 15.7%
-nu 	1.04e+21 POT	Scaling: 0.0075	826956 events	 NeutrinoID: 43.5%
-dirt 	3.28e+20 POT	Scaling: 0.024	106035 events	 NeutrinoID: 22.9%
-nue 	7.77e+22 POT	Scaling: 0.0001	130978 events	 NeutrinoID: 80.0%
-nue sample: nueccinc passing Slice ID 	83.90%
+off 	0 POT	Scaling: 0.12	877637 events	 NeutrinoID: 14.1% Duplicated daughters in sample: 10043
+on 	3.82e+19 POT	Scaling: 1	147369 events	 NeutrinoID: 22.8% Duplicated daughters in sample: 195
+ccpi0 	3.49e+21 POT	Scaling: 0.011	99824 events	 NeutrinoID: 82.8%
+dirt 	3.22e+20 POT	Scaling: 0.12	104176 events	 NeutrinoID: 22.8%
+elee_high 	8.99e+22 POT	Scaling: 0.00042	21878 events	 NeutrinoID: 74.2% Duplicated daughters in sample: 1146
+elee_high sample: nueccinc passing Slice ID 	77.95%
+elee_low 	6.91e+23 POT	Scaling: 5.5e-05	20792 events	 NeutrinoID: 66.4% Duplicated daughters in sample: 34
+elee_low sample: nueccinc passing Slice ID 	70.68%
+ncpi0 	2.73e+21 POT	Scaling: 0.014	104913 events	 NeutrinoID: 41.4% Duplicated daughters in sample: 7
+nu 	6.93e+20 POT	Scaling: 0.055	554245 events	 NeutrinoID: 42.8% Duplicated daughters in sample: 113
+nu sample: nueccinc passing Slice ID 	84.07%
+nue 	5.29e+22 POT	Scaling: 0.00072	89335 events	 NeutrinoID: 79.3%
+nue sample: nueccinc passing Slice ID 	83.08%
+
 
 ```
 
 POT count for Run1 samples [v25/26]:
-/uboone/app/users/wvdp/RootTrees/1115/run1
+/uboone/app/users/wvdp/RootTrees/1115/run3
 ```
 on 	3.9e+19 POT	Scaling: 1	150450 events	 NeutrinoID: 22.8%
 off 	0 POT	        Scaling: 0.14	808005 events	 NeutrinoID: 14.1%
