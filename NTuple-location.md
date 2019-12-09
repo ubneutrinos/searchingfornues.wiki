@@ -2,6 +2,8 @@ Current samples produced on v16 [MCC9.1] files using `searchingfornues` `v08_00_
 
 ### BNL NTUPLES
 
+Also available on google [spreadsheet](https://docs.google.com/spreadsheets/d/1vdcm3FoYIF1XiS6qx4qTCbaTH79vu-Sb5j8dnqctaTM/edit?usp=sharing).
+
 RUN 3 Path: `/uboone/data/users/davidc/searchingfornues/v08_00_00_25/cc0pinp/1205/`
 
 ```
