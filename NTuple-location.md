@@ -2,7 +2,7 @@ Current samples produced on v16 [MCC9.1] files using `searchingfornues` `v08_00_
 
 ### BNL NTUPLES
 
-Path: `/uboone/data/users/davidc/searchingfornues/v08_00_00_25/cc0pinp/1205/`
+RUN 3 Path: `/uboone/data/users/davidc/searchingfornues/v08_00_00_25/cc0pinp/1205/`
 
 ```
 data [7.42e18] file: data_bnb_mcc9.1_v08_00_00_25_reco2_G1_beam_good_reco2_1e19.root
@@ -18,7 +18,21 @@ eLEE low [6.41e23] 2 On Scaling : 1.16e-5 file: prestage_prodgenie_eLee_low_over
 CCpi0TRAINING  [6.13E21] 2 On scaling : 1.21e-3 file: prodgenie_nc_pi0_uboone_overlay_mcc9_v08_00_00_26_Nov_v08_00_00_26_run3_G_reco2.root
 ```
 
+RUN 1 Path: `/uboone/data/users/davidc/searchingfornues/v08_00_00_25/cc0pinp/1205/`
 
+```
+data [3.71e19] file: data_bnb_mcc9.1_v08_00_00_25_reco2_C1_beam_good_reco2_5e19.root
+C1 Off 2 On scaling : 4.42e-1 file: data_extbnb_mcc9.1_v08_00_00_25_reco2_C1_all_reco2.root
+C2 Off 2 On scaling : 8.26e-1 file: data_extbnb_mcc9.1_v08_00_00_25_reco2_C2_all_reco2.root
+MC  [1.31e21] 2 On scaling : 2.82e-2 file: prodgenie_bnb_nu_uboone_overlay_mcc9.1_v08_00_00_26_filter_run1_reco2_reco2.root
+NCpi0  [2.85e21] 2 On scaling : 1.30e-2 file: prodgenie_nc_pi0_uboone_overlay-v08_00_00_26_run1_reco2_reco2.root
+CCpi0  [3.49e21] 2 On scaling : 1.06e-2 file: prodgenie_cc_pi0_uboone_overlay_v08_00_00_26_run1_reco2.root
+NUE [5.29e22] 2 On scaling : 7.00e-4 file: prodgenie_bnb_intrinsice_nue_uboone_overlay_mcc9.1_v08_00_00_26_run1_reco2_reco2.root
+DRT [3.23e20] 2 On scaling : 1.15e-1 file: prodgenie_bnb_dirt_overlay_mcc9.1_v08_00_00_26_run1_reco2_reco2.root
+eLEE high [8.99e22] 2 On Scaling : 4.12e-4 file: prestage_prodgenie_eLee_high_overlay_det_var_run1_mcc9.1_v08_00_00_26_cv_reco2.root
+eLEE low [6.91e23] 2 On Scaling : 5.36e-5 file: prestage_prodgenie_eLee_low_overlay_det_var_run1_mcc9.1_v08_00_00_26_cv_reco2.root
+CCpi0TRAINING  [2.77E21] 2 On scaling : 1.34e-2 file: prodgenie_cc_pi0_uboone_overlay_supplementsameEXT_v08_00_00_26_run1_reco2.root
+```
 
 ### LATEST NTUPLES
 
