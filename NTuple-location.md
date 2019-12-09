@@ -1,5 +1,25 @@
 Current samples produced on v16 [MCC9.1] files using `searchingfornues` `v08_00_00_25` from `develop` with the `cc0pinp` SelectionTool can be found at:
 
+### BNL NTUPLES
+
+Path: `/uboone/data/users/davidc/searchingfornues/v08_00_00_25/cc0pinp/1205/`
+
+```
+data [7.42e18] file: data_bnb_mcc9.1_v08_00_00_25_reco2_G1_beam_good_reco2_1e19.root
+G1 Off 2 On scaling : 3.51e-2 file: data_extbnb_mcc9.1_v08_00_00_25_reco2_G1_all_reco2.root
+G2 Off 2 On scaling : 2.18e-1 file: data_extbnb_mcc9.1_v08_00_00_25_reco2_G2_all_reco2.root
+MC  [1.34e21] 2 On scaling : 5.53e-3 file: prodgenie_bnb_nu_uboone_overlay_mcc9.1_v08_00_00_26_filter_run3_reco2_G_reco2.root
+NCpi0  [2.31e21] 2 On scaling : 3.21e-3 file: prodgenie_nc_pi0_uboone_overlay_mcc9.1_v08_00_00_26_run3_G_reco2.root
+CCpi0  [5.50e21] 2 On scaling : 1.35e-3 file: prodgenie_cc_pi0_uboone_overlay_v08_00_00_26_run3_G_reco2.root
+NUE [5.91e22] 2 On scaling : 1.26e-4 file: prodgenie_bnb_intrinsice_nue_uboone_overlay_mcc9.1_v08_00_00_26_run3_reco2_reco2.root
+DRT [3.272e20] 2 On scaling : 2.26e-2 file: prodgenie_bnb_dirt_overlay_mcc9.1_v08_00_00_26_run3_reco2_reco2.root
+eLEE high [7.60e22] 2 On Scaling : 9.76e-5 file: prestage_prodgenie_eLee_high_overlay_det_var_run3_mcc9.1_v08_00_00_26_cv_reco2.root
+eLEE low [6.41e23] 2 On Scaling : 1.16e-5 file: prestage_prodgenie_eLee_low_overlay_det_var_run3_mcc9.1_v08_00_00_26_cv_reco2.root
+CCpi0TRAINING  [6.13E21] 2 On scaling : 1.21e-3 file: prodgenie_nc_pi0_uboone_overlay_mcc9_v08_00_00_26_Nov_v08_00_00_26_run3_G_reco2.root
+```
+
+
+
 ### LATEST NTUPLES
 
 POT count for Run3 samples:
