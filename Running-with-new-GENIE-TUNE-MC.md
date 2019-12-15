@@ -29,7 +29,7 @@ To setup environment / make changes / recompile / run locally:
 
 Setup environment:
 ```
-cd /uboone/app/users/$(USER)/v08_00_00_30/
+cd /uboone/app/users/${USER}/v08_00_00_30/
 source /cvmfs/uboone.opensciencegrid.org/products/setup_uboone.sh
 source localProducts_larsoft_v08_05_00_10_e17_prof/setup
 mrbslp
