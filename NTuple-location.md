@@ -1,4 +1,4 @@
-Current samples produced on v16 [MCC9.1] files using `searchingfornues` `v08_00_00_25` from `develop` with the `cc0pinp` SelectionTool can be found at:
+Current samples produced on v25/v26 [MCC9.1] files using `searchingfornues` `v08_00_00_30` from `v30genie` with the `cc0pinp` SelectionTool can be found at:
 
 ### GENIE-TUNE NTUPLES
 
