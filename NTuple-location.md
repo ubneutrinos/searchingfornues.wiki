@@ -1,5 +1,13 @@
 Current samples produced on v16 [MCC9.1] files using `searchingfornues` `v08_00_00_25` from `develop` with the `cc0pinp` SelectionTool can be found at:
 
+### GENIE-TUNE NTUPLES
+
+Files available at path `/uboone/data/users/davidc/searchingfornues/v08_00_00_30/cc0pinp/0104/`
+
+File names and POT normalization are available on google [spreadsheets](https://docs.google.com/spreadsheets/d/1vdcm3FoYIF1XiS6qx4qTCbaTH79vu-Sb5j8dnqctaTM/edit?usp=sharing) under the sheet `v30/0104`.
+
+![topological scoree](https://www.nevis.columbia.edu/~dcaratelli/showandtell/sliceID_toposcore.png)
+
 ### BNL NTUPLES
 
 Also available on google [spreadsheet](https://docs.google.com/spreadsheets/d/1vdcm3FoYIF1XiS6qx4qTCbaTH79vu-Sb5j8dnqctaTM/edit?usp=sharing).
