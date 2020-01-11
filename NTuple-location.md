@@ -1,10 +1,10 @@
-Current samples produced on v25/v26 [MCC9.1] files using `searchingfornues` `v08_00_00_30` from `v30genie` with the `cc0pinp` SelectionTool can be found at:
+Current samples produced on v25/v26 [MCC9.1] files using `searchingfornues` `v08_00_00_33` from `v30genie` with the `cc0pinp` SelectionTool can be found at:
 
 ### GENIE-TUNE NTUPLES
 
-Files available at path `/uboone/data/users/davidc/searchingfornues/v08_00_00_30/cc0pinp/0104/`
+Files available at path `/uboone/data/users/davidc/searchingfornues/v08_00_00_33/cc0pinp/0109/`
 
-File names and POT normalization are available on google [spreadsheets](https://docs.google.com/spreadsheets/d/1vdcm3FoYIF1XiS6qx4qTCbaTH79vu-Sb5j8dnqctaTM/edit?usp=sharing) under the sheet `v30/0104`.
+File names and POT normalization are available on google [spreadsheets](https://docs.google.com/spreadsheets/d/1vdcm3FoYIF1XiS6qx4qTCbaTH79vu-Sb5j8dnqctaTM/edit?usp=sharing) under the sheet `v33/0109`.
 
 ![topological scoree](https://www.nevis.columbia.edu/~dcaratelli/showandtell/sliceID_toposcore.png)
 
