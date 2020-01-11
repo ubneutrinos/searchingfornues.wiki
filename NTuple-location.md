@@ -6,8 +6,8 @@ Files available at path `/uboone/data/users/davidc/searchingfornues/v08_00_00_33
 
 File names and POT normalization are available on google [spreadsheets](https://docs.google.com/spreadsheets/d/1vdcm3FoYIF1XiS6qx4qTCbaTH79vu-Sb5j8dnqctaTM/edit?usp=sharing) under the sheet `v33/0109`.
 
-<img src="https://www.nevis.columbia.edu/~dcaratelli/showandtell/sliceID_toposcore_v33_0109.png" width="448">
-<img src="https://www.nevis.columbia.edu/~dcaratelli/showandtell/sliceID_toposcore_v33_0109_RUN3.png" width="448">
+<img src="https://www.nevis.columbia.edu/~dcaratelli/showandtell/sliceID_toposcore_v33_0109.png" width="348">
+<img src="https://www.nevis.columbia.edu/~dcaratelli/showandtell/sliceID_toposcore_v33_0109_RUN3.png" width="348">
 
 ### BNL NTUPLES
 
