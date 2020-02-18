@@ -7,6 +7,7 @@ Files available at path `/uboone/data/users/davidc/searchingfornues/v08_00_00_33
 File names and POT normalization are available on google [spreadsheets](https://docs.google.com/spreadsheets/d/1vdcm3FoYIF1XiS6qx4qTCbaTH79vu-Sb5j8dnqctaTM/edit?usp=sharing) under the sheet `v33/0217`.
 
 **NOTE**: only RUN1 samples vailable.
+
 **NOTE**: full EventWeight variations not available for SBNFit work.
 
 <img src="https://www.nevis.columbia.edu/~dcaratelli/showandtell/sliceID_validation_RUN1.png" width="348">
