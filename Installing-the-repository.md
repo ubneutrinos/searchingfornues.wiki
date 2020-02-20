@@ -22,6 +22,9 @@ rm -rf searchingfornues
 git clone https://github.com/ubneutrinos/searchingfornues #or git@github.com:ubneutrinos/searchingfornues.git
 cd searchingfornues/
 git checkout -b v30genie -t origin/v30genie
+cd $MRB_TOP/srcs
+mrb g -t v08_04_00_10 larreco
+cp /uboone/app/users/davidc/v08_00_00_33/srcs/larreco/larreco/Calorimetry/Calorimetry_module.cc larreco/larreco/Calorimetry/.
 cd $MRB_BUILDDIR
 mrbsetenv
 mrb i -j
