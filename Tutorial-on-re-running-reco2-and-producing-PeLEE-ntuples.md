@@ -1,6 +1,6 @@
 This is a brief tutorial to run PeLEE code on a nue intrinsic file. It also gives some instructions to re-run reconstruction.
 
-Most of these instructions are taken from the [Installing-the-repository](Installing-the-repository) page. Login to a gpvm and run the following to setup the uboonecode release:
+Login to a gpvm and run the following to setup the uboonecode release (see also the [Installing-the-repository](Installing-the-repository) page):
 
     mkdir pelee-tutorial
     cd pelee-tutorial/
