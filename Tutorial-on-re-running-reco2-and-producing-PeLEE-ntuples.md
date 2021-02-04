@@ -25,7 +25,7 @@ Now add the searchingfornues code, and a small update to the Calorimetry module 
     mrbsetenv
     mrb i -j 10
 
-At this point we can run the code. First we need to locate an input file:
+At this point we can run the code. First we need to locate an input file. Datasets are listed from the [AnalysisTools page](https://microboone-exp.fnal.gov/at_work/AnalysisTools/). We are interested in the reco2 dataset, that you can find by clicking on the number in the first column in pages like [this one](https://microboone-exp.fnal.gov/at_work/AnalysisTools/mc/mcc9.0/details_june2019_v16.html).
 
     samweb list-files "defname:prodgenie_bnb_intrinsice_nue_uboone_overlay_mcc9.1_v08_00_00_26_run1_reco2_reco2"
     samweb locate-file PhysicsRun-2016_6_7_15_41_44-0006506-00135_20160608T021957_ext_unbiased_20160608T043254_merged_gen_20190426T005218_eventweight_20190426T010929_g4_dets_8dbefd99-e630-4627-a265-127369d0f26a.root
