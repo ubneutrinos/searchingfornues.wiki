@@ -31,6 +31,7 @@ At this point we can run the code. First we need to locate an input file. Datase
     samweb locate-file PhysicsRun-2016_6_7_15_41_44-0006506-00135_20160608T021957_ext_unbiased_20160608T043254_merged_gen_20190426T005218_eventweight_20190426T010929_g4_dets_8dbefd99-e630-4627-a265-127369d0f26a.root
     ln -s /pnfs/uboone/overlay/uboone/reconstructed/prod_v08_00_00_26/prodgenie_bnb_intrinsice_nue_uboone_overlay_mcc9.1_v08_00_00_26/run1_reco2/PhysicsRun-2016_6_7_15_41_44-0006506-00135_20160608T021957_ext_unbiased_20160608T043254_merged_gen_20190426T005218_eventweight_20190426T010929_g4_dets_8dbefd99-e630-4627-a265-127369d0f26a.root inputfile.root
 
+In case the original file is not staged on disk, a copy can by found at `/uboone/data/users/cerati/tutorial-searchingfornues/`.
 Now we are ready to run the ntuple maker on the input file. The ntuple will be located in a file called neutrinoselection_filt.root; feel free to open it interactively and browse its content.
 
     lar -c ubana/ubana/searchingfornues/Selection/job/run_neutrinoselectionfilter_run1_overlay_cc0pinp.fcl -s inputfile.root -n 1
