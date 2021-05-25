@@ -12,11 +12,12 @@ conda install scikit-learn
 conda install jupyter
 conda install pandas
 conda install matplotlib
-conda install -c conda-forge uproot
+conda install -c conda-forge uproot==3.11.6
 conda install dask-core
 conda install -c conda-forge xgboost
 conda install -c conda-forge shap
 ```
+(specifying the uproot version was found to be necessary by Daniel Carber, working on ubuntu v18.04)
 
 (3) To activate this local python setup type from the terminal:
 
