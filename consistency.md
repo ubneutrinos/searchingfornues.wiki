@@ -7,7 +7,9 @@ PeLEE 1e0p events folder: `/uboone/data/users/davidc/consistency/1e0p/`
 Files in each subfolder: `nue.root`, `data.root`, `ext.root`.
 
 POT scaling weights per sample:
-* nue: 
+* nue: 0.00355
+* ext: 0.37842
+* data: 1.00000
 
 ## NTuple content:
 
