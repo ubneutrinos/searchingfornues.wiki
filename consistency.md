@@ -24,7 +24,9 @@ POT scaling weights per sample:
  reco_e          = 0.9682
 ```
 
-## Source of MC samples:
+Shower energy and reco energy are in GeV. dE/dx is in MeV/cm. Vertex coordinates in centimeters.
+
+## SAM definition source of MC samples:
 
 nue: 
 * `prodgenie_bnb_intrinsice_nue_uboone_overlay_mcc9.1_v08_00_00_26_run3_reco2_reco2` [100%]
