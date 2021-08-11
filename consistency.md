@@ -4,12 +4,16 @@ PeLEE 1eNp events folder: `/uboone/data/users/davidc/consistency/1eNp/`
 
 PeLEE 1e0p events folder: `/uboone/data/users/davidc/consistency/1e0p/`
 
-Files in each subfolder: `nue.root`, `data.root`, `ext.root`.
+Files in each subfolder: `nue.root`, `data.root`, `ext.root`, `mc.root`, `dirt.root`.
 
 POT scaling weights per sample:
 * nue: 0.00355
 * ext: 0.37842
 * data: 1.00000
+* mc: 0.18692
+* dirt: 0.42848
+
+Run/Subrun lists are available in the directory `/uboone/data/users/davidc/consistency/` in the files `POTmc.root`, `POTnue.root`, `POTdirt.root`, `POText.root`, `POTbnb.root`. The information is contained in the `SubRun` TTree.
 
 ## NTuple content:
 
