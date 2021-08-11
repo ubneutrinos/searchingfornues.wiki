@@ -30,6 +30,8 @@ Shower energy and reco energy are in GeV. dE/dx is in MeV/cm. Vertex coordinates
 
 ## SAM definition source of MC samples:
 
+[parenthesis denote % sample processed]
+
 nue: 
 * `prodgenie_bnb_intrinsice_nue_uboone_overlay_mcc9.1_v08_00_00_26_run3_reco2_reco2` [100%]
 * `prodgenie_bnb_intrinsic_nue_overlay_run2_v08_00_00_35_run2a_reco2_reco2` [99%]
