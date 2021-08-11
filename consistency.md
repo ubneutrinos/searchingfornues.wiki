@@ -40,3 +40,13 @@ nue:
 * `prodgenie_bnb_intrinsice_nue_uboone_overlay_mcc9.1_v08_00_00_26_run3_reco2_reco2` [100%]
 * `prodgenie_bnb_intrinsic_nue_overlay_run2_v08_00_00_35_run2a_reco2_reco2` [99%]
 * `prodgenie_bnb_intrinsice_nue_uboone_overlay_mcc9.1_v08_00_00_26_run1_reco2_reco2` [99%]
+
+mc:
+* `prodgenie_bnb_nu_uboone_overlay_mcc9.1_v08_00_00_26_filter_run3_reco2_G_reco2` [100%]
+* `prodgenie_bnb_nu_uboone_overlay_mcc9.1_v08_00_00_26_filter_run2_reco2_D1D2_reco2` [100%]
+* `prodgenie_bnb_nu_uboone_overlay_mcc9.1_v08_00_00_26_filter_run1_reco2_reco2` [100%]
+
+dirt:
+* `prodgenie_bnb_dirt_overlay_mcc9.1_v08_00_00_26_run3_reco2_reco2` [100%]
+* `prodgenie_dirt_overlay_v08_00_00_35_all_run2_reco2_reco2.root` [100%]
+* `prodgenie_bnb_dirt_overlay_mcc9.1_v08_00_00_26_run1_reco2_reco2` [100%]
