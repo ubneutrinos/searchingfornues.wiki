@@ -4,6 +4,10 @@ PeLEE 1eNp events folder: `/uboone/data/users/davidc/consistency/1eNp/`
 
 PeLEE 1e0p events folder: `/uboone/data/users/davidc/consistency/1e0p/`
 
+Files in each subfolder: `nue.root`, `data.root`, `ext.root`.
+
+POT scaling weights
+
 ## NTuple content:
 
 ```
