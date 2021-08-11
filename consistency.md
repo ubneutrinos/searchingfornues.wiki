@@ -1,4 +1,10 @@
-NTuple branches:
+**NTuple location:
+
+PeLEE 1eNp events folder: `/uboone/data/users/davidc/consistency/1eNp/'
+
+PeLEE 1e0p events folder: `/uboone/data/users/davidc/consistency/1e0p/'
+
+**NTuple content:
 
 ```
  run             = 7017
@@ -12,3 +18,6 @@ NTuple branches:
  reco_e          = 0.9682
  reco_e          = 0.9682
 ```
+
+**Source of samples:
+
