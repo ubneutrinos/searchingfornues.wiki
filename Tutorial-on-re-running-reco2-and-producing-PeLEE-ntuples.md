@@ -4,7 +4,7 @@ Login to a gpvm and run the following to setup the uboonecode release (see also 
 
     mkdir pelee-tutorial
     cd pelee-tutorial/
-    source /grid/fermiapp/products/uboone/setup_uboone.sh
+    source /grid/fermiapp/products/uboone/setup_uboone_mcc9.sh
     setup uboonecode v08_00_00_33 -q e17:prof
     mrb newDev
     source localProducts_larsoft_v08_05_00_11_e17_prof/setup
