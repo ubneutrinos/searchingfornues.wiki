@@ -9,7 +9,7 @@ The following recipe removes the `searchingfornues` package in `ubana` and repla
 Currently working off of branch `v30genie`.
 
 ```
-source /grid/fermiapp/products/uboone/setup_uboone.sh
+source /grid/fermiapp/products/uboone/setup_uboone_mcc9.sh
 setup uboonecode v08_00_00_60 -q e17:prof
 mkdir /uboone/app/users/$USER/searchingfornues
 cd /uboone/app/users/$USER/searchingfornues
