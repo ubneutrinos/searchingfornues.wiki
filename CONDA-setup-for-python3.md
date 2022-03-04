@@ -37,7 +37,7 @@ conda env export --from-history -n pelee > pelee.yaml
 Then edit the file to remove the entries (and related subentries) about "channels" and "prefix".
 
 Now you can remove miniconda. Remove the installation directory and any other related directory or file (e.g. `~/conda`).
-You are ready to install the conda-forge version of conda, after downloading the script, execute it and follow the instructions:
+You are ready to install the conda-forge version of conda, after downloading the script from https://github.com/conda-forge/miniforge, execute it and follow the instructions:
 ```
 bash Miniforge3-MacOSX-x86_64.sh
 ```
