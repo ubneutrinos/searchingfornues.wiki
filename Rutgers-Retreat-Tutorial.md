@@ -22,6 +22,14 @@ This uses only a minimal set of files for Run1 open data, get them from:
 
 [ApplySelectionTutorial.ipynb](https://github.com/ubneutrinos/PELEE/blob/newmcfilteredsamples/ApplySelectionTutorial.ipynb)<br>
 [Plotter-Unified-NuMu.ipynb](https://github.com/ubneutrinos/PELEE/blob/newmcfilteredsamples/Plotter-Unified-NuMu.ipynb)
+[Plotter-Unified.ipynb](https://github.com/ubneutrinos/PELEE/blob/newmcfilteredsamples/Plotter-Unified.ipynb)
+
+Main upgrades needed:
+* access to full set of ntuples (including specific MC samples, multiple runs, detector systematics)
+* use `load_data_run123.py` to load them
+* use `EvaluateDetSys.ipynb` to estimate detector uncertainties
+* you may need to update the event categorization to match your analysis needs
+* ... reach out to us if you have any question!
 
 ## Event display
 
