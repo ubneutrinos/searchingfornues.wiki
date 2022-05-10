@@ -26,3 +26,5 @@ This uses only a minimal set of files for Run1 open data, get them from:
 ## Event display
 
 [Gallery event display tutorial](https://cdcvs.fnal.gov/redmine/projects/uboone-physics-analysis/wiki/Gallery_Event_Display_-_How_To)
+Once you are setup, you can run:<br>
+``evd.py -T /uboone/data/users/elenag/UnblindingEvd/BNB_1eNpRun123.root``
