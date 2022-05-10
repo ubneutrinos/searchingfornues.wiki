@@ -2,7 +2,7 @@
 
 ## PeLEE ntuples overview
 
-See presentation to SBN frameworks
+See [presentation](https://drive.google.com/file/d/1v2Q6D_We9XKL0OiQENkzWVxzmSLDDsAP/view?usp=sharing) to SBN analysis frameworks
 
 [Tutorial to produce ntuples from reco2 files](https://github.com/ubneutrinos/searchingfornues/wiki/Tutorial-on-re-running-reco2-and-producing-PeLEE-ntuples)
 
