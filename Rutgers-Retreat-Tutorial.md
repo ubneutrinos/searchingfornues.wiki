@@ -12,7 +12,10 @@ See [presentation](https://drive.google.com/file/d/1v2Q6D_We9XKL0OiQENkzWVxzmSLD
 
 ## A basic example
 
-This uses only a minimal set of files for Run1 open data:
+This uses only a minimal set of files for Run1 open data, get them from:
+`/uboone/data/users/cerati/searchingfornues/tutorial/data_bnb_mcc9.1_v08_00_00_25_reco2_C1_beam_good_reco2_5e19.root`
+`/uboone/data/users/cerati/searchingfornues/tutorial/data_extbnb_mcc9.1_v08_00_00_25_reco2_C_all_reco2.root`
+`/uboone/data/users/cerati/searchingfornues/tutorial/prodgenie_bnb_nu_uboone_overlay_mcc9.1_v08_00_00_26_filter_run1_reco2_reco2.root`<br>
 [BasicTutorial.ipynb](https://github.com/ubneutrinos/PELEE/blob/newmcfilteredsamples/BasicTutorial.ipynb)
 
 ## More advanced usage
