@@ -50,4 +50,102 @@ Here is an example XML file to produce PeLEE NTuples:
     <!--<local>/pnfs/uboone/resilient/users/davidc/jobs/&release;/local_nogenie_onebyone.tar</local>-->
   </larsoft>
 
+  <!-- Project stages -->
+
+  <stage name="run4a">
+    <inputdef>&run4a;</inputdef>
+    <fcl>run_eventweight_microboone_sep24.fcl</fcl>
+    <fcl>run_eventweight_microboone_sep24_extragenieall_1.fcl</fcl>
+    <fcl>run_eventweight_microboone_sep24_extragenieall_2.fcl</fcl>
+    <fcl>run_eventweight_microboone_sep24_extragenieall_3.fcl</fcl>
+    <fcl>run_eventweight_microboone_sep24_extragenieall_4.fcl</fcl>
+    <!--<fcl>run_neutrinoselectionfilter_run3_overlay_cc0pinp_GenieKnobs.fcl</fcl>-->
+    <fcl>run_neutrinoselectionfilter_run3_overlay_cc0pinp.fcl</fcl>
+    <outdir>/pnfs/uboone/scratch/users/&user;/&release;/&name;/&date;/&run4a;/&version;</outdir>
+    <logdir>/pnfs/uboone/scratch/users/&user;/&release;/&name;/&date;/&run4a;/&version;</logdir>
+    <workdir>/pnfs/uboone/scratch/users/&user;/work/&release;/&name;/&date;/&run4a;/&version;</workdir>
+    <bookdir>/uboone/data/users/&user;/book/&release;/&name;/&date;/&run4a;/&version;</bookdir>
+    <datatier>reconstructed</datatier>
+    <defname>&name;_&tag;_reco</defname>
+    <check>0</check>
+    <memory>2000</memory>
+    <disk>20GB</disk>
+    <numjobs>610</numjobs>
+    <maxfilesperjob>10</maxfilesperjob>
+    <schema>gsiftp</schema> <!-- Herb's work-around -->
+    <jobsub>--expected-lifetime=24h --append_condor_requirements='(TARGET.HAS_CVMFS_uboone_opensciencegrid_org==true)' -e XRD_CONNECTIONRETRY=32 -e XRD_REDIRECTLIMIT=2\
+55 -e XRD_REQUESTTIMEOUT=3600 </jobsub>
+    <jobsub_start>--expected-lifetime=24h --append_condor_requirements='(TARGET.HAS_CVMFS_uboone_opensciencegrid_org==true)'</jobsub_start>
+  </stage>
+
+
+  <stage name="dirt">
+    <inputdef>&dirt;</inputdef>
+    <fcl>run_eventweight_microboone_sep24.fcl</fcl>
+    <fcl>run_eventweight_microboone_sep24_extragenieall_1.fcl</fcl>
+    <fcl>run_eventweight_microboone_sep24_extragenieall_2.fcl</fcl>
+    <fcl>run_eventweight_microboone_sep24_extragenieall_3.fcl</fcl>
+    <fcl>run_eventweight_microboone_sep24_extragenieall_4.fcl</fcl>
+    <!--<fcl>run_neutrinoselectionfilter_run3_overlay_cc0pinp_GenieKnobs.fcl</fcl>-->
+    <fcl>run_neutrinoselectionfilter_run3_overlay_cc0pinp.fcl</fcl>
+    <outdir>/pnfs/uboone/scratch/users/&user;/&release;/&name;/&date;/&dirt;/&version;</outdir>
+    <logdir>/pnfs/uboone/scratch/users/&user;/&release;/&name;/&date;/&dirt;/&version;</logdir>
+    <workdir>/pnfs/uboone/scratch/users/&user;/work/&release;/&name;/&date;/&dirt;/&version;</workdir>
+    <bookdir>/uboone/data/users/&user;/book/&release;/&name;/&date;/&dirt;/&version;</bookdir>
+    <datatier>reconstructed</datatier>
+    <defname>&name;_&tag;_reco</defname>
+    <check>0</check>
+    <memory>2000</memory>
+    <disk>20GB</disk>
+    <numjobs>700</numjobs>
+    <maxfilesperjob>10</maxfilesperjob>
+    <schema>gsiftp</schema> <!-- Herb's work-around -->
+    <jobsub>--expected-lifetime=24h --append_condor_requirements='(TARGET.HAS_CVMFS_uboone_opensciencegrid_org==true)' -e XRD_CONNECTIONRETRY=32 -e XRD_REDIRECTLIMIT=2\
+55 -e XRD_REQUESTTIMEOUT=3600 </jobsub>
+    <jobsub_start>--expected-lifetime=24h --append_condor_requirements='(TARGET.HAS_CVMFS_uboone_opensciencegrid_org==true)'</jobsub_start>
+  </stage>
+
+  <stage name="bnbr4a">
+    <inputdef>&bnb;</inputdef>
+    <fcl>run_neutrinoselectionfilter_run3_dataON_cc0pinp.fcl</fcl>
+    <outdir>/pnfs/uboone/scratch/users/&user;/&release;/&name;/&date;/&bnb;/&version;</outdir>
+    <logdir>/pnfs/uboone/scratch/users/&user;/&release;/&name;/&date;/&bnb;/&version;</logdir>
+    <workdir>/pnfs/uboone/scratch/users/&user;/work/&release;/&name;/&date;/&bnb;/&version;</workdir>
+    <bookdir>/uboone/data/users/&user;/book/&release;/&name;/&date;/&bnb;/&version;</bookdir>
+    <datatier>reconstructed</datatier>
+    <defname>&name;_&tag;_reco</defname>
+    <check>0</check>
+    <memory>2000</memory>
+    <disk>20GB</disk>
+    <numjobs>1900</numjobs>
+    <maxfilesperjob>10</maxfilesperjob>
+    <schema>gsiftp</schema> <!-- Herb's work-around -->
+    <jobsub>--expected-lifetime=24h --append_condor_requirements='(TARGET.HAS_CVMFS_uboone_opensciencegrid_org==true)' -e XRD_CONNECTIONRETRY=32 -e XRD_REDIRECTLIMIT=2\
+55 -e XRD_REQUESTTIMEOUT=3600 </jobsub>
+    <jobsub_start>--expected-lifetime=24h --append_condor_requirements='(TARGET.HAS_CVMFS_uboone_opensciencegrid_org==true)'</jobsub_start>
+  </stage>
+
+
+  <stage name="ext">
+    <inputdef>&ext;</inputdef>
+    <fcl>run_neutrinoselectionfilter_run3_dataOFF_cc0pinp.fcl</fcl>
+    <outdir>/pnfs/uboone/scratch/users/&user;/&release;/&name;/&date;/&ext;/&version;</outdir>
+    <logdir>/pnfs/uboone/scratch/users/&user;/&release;/&name;/&date;/&ext;/&version;</logdir>
+    <workdir>/pnfs/uboone/scratch/users/&user;/work/&release;/&name;/&date;/&ext;/&version;</workdir>
+    <bookdir>/uboone/data/users/&user;/book/&release;/&name;/&date;/&ext;/&version;</bookdir>
+    <datatier>reconstructed</datatier>
+    <defname>&name;_&tag;_reco</defname>
+    <check>0</check>
+    <memory>2000</memory>
+    <disk>20GB</disk>
+    <numjobs>3200</numjobs>
+    <maxfilesperjob>10</maxfilesperjob>
+    <schema>gsiftp</schema> <!-- Herb's work-around -->
+    <jobsub>--expected-lifetime=24h --append_condor_requirements='(TARGET.HAS_CVMFS_uboone_opensciencegrid_org==true)' -e XRD_CONNECTIONRETRY=32 -e XRD_REDIRECTLIMIT=2\
+55 -e XRD_REQUESTTIMEOUT=3600 </jobsub>
+    <jobsub_start>--expected-lifetime=24h --append_condor_requirements='(TARGET.HAS_CVMFS_uboone_opensciencegrid_org==true)'</jobsub_start>
+  </stage>
+
+
+
 ```
