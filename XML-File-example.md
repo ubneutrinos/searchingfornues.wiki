@@ -1,6 +1,6 @@
 Here is an example XML file to produce PeLEE NTuples:
 
-'''
+`
 <?xml version="1.0"?>
 
 <!-- Production Project -->
@@ -49,5 +49,4 @@ Here is an example XML file to produce PeLEE NTuples:
     <!--<local>/pnfs/uboone/resilient/users/davidc/jobs/&release;/local_onebyone.tar</local>-->
     <!--<local>/pnfs/uboone/resilient/users/davidc/jobs/&release;/local_nogenie_onebyone.tar</local>-->
   </larsoft>
-
-'''
+`
