@@ -1,6 +1,6 @@
 Author and contact: David Caratelli
 
-Here is an example XML file to produce PeLEE NTuples:
+This document describes an example XML file to produce PeLEE NTuples. The XML itself, which you may want to copy-paste to start your campaign, is available at `/uboone/app/users/davidc/v08_00_00_64/job/grid_cc0pinp_run4.xml`.
 
 PeLEE NTuples are produced using input Pandora Reco2 files. The XML described in this page is an example showing how to use such Reco2 to produce PeLEE NTuples, general guidance on input parameters needed for the submission, and specifics related to the processing of on-beam, off-beam, and overlay samples from different runs.
 
