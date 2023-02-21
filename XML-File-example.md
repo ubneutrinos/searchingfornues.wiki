@@ -16,9 +16,8 @@ Because the Cosmic Ray Tagger (CRT) became available only in the middle of Micro
 5. off-beam Runs 1, 2, and 3 epoch F: `run_neutrinoselectionfilter_run1_data_cc0pinp.fcl` (note: same as for on-beam!)
 6. off-beam Runs 3 epoch G and beyond: `run_neutrinoselectionfilter_run3_dataOFF_cc0pinp.fcl`
 
-Project setup:
-
-NOTE. You will need to change the following fields [currently using `XXXXXX` as placeholder]:
+### Project setup:
+The block of code below shows the general XML setup I use for my PeLEE NTuple production. You will need to change the following fields [currently using `XXXXXX` as placeholder]:
 * `release`: this should match the release you are using (e.g. in your uboonecode tarball)
 * `date`: I use this to better keep track of what jobs have been submitted when. This is used to determine the output folder where output NTuples are stored. Not a necessary feature, and you may modify the xml file to better match your bookkeeping preferences.
 * `user`: your GPVM username.
@@ -38,13 +37,8 @@ NOTE. You will need to change the following fields [currently using `XXXXXX` as 
 <!ENTITY date "XXXXXX">
 <!ENTITY user "XXXXXX">
 
-<!ENTITY bnbr3aold  "data_bnb_mcc9.1_v08_00_00_25_reco2_G1_beam_good_reco2_1e19">
-<!ENTITY bnbr3a  "run3a_beamon_run4workflow_reco2_pandora_reco2_beam_good">
-<!ENTITY run4a   "prod_extunbiased_standard_nu_overlay_run4a_reco2_WC_v08_00_00_63_pndr_reco2_reco2_goodruns_goodbeam">
-<!ENTITY dirt    "prod_extunbiased_bnb_dirt_overlay_run4a_reco2_v08_00_00_63_run4a_reco2_goodruns_goodbeam">
+<!ENTITY overlay   "prod_extunbiased_standard_nu_overlay_run4a_reco2_WC_v08_00_00_63_pndr_reco2_reco2_goodruns_goodbeam">
 <!ENTITY bnb     "bnb_on_run4a_reco2_v08_00_00_63_POT_DEBUG_run4a_reco2_beam_good" >
-<!ENTITY bnb4b   "bnb_on_run4b_reco2_v08_00_00_63_run4b_reco2_beam_good" >
-<!ENTITY bnb1    "data_bnb_mcc9.1_v08_00_00_25_reco2_C1_beam_good_reco2_5e19" >
 <!ENTITY ext     "bnb_run4a_ext_reco2_v08_00_00_63_run4a_reco2_all" >
 
 <!ENTITY version   "v03" >
@@ -74,6 +68,8 @@ NOTE. You will need to change the following fields [currently using `XXXXXX` as 
   <!-- Project stages -->
 
 ```
+
+The examples below show what setup is used to produce overlay (of any type, e.g. generic MC, dirt, nue intrinsic, etc...), on-beam, and off-beam NTuples. These are, as an example, using Run4 data/overlay. Note that the XML references the samples as defined in the block of code above (see "ENTITY").
 
 Overlay:
 
@@ -107,7 +103,7 @@ Overlay:
 on-beam (BNB):
 
 ```
-  <stage name="bnbr4a">
+  <stage name="bnb">
     <inputdef>&bnb;</inputdef>
     <fcl>run_neutrinoselectionfilter_run3_dataON_cc0pinp.fcl</fcl>
     <outdir>/pnfs/uboone/scratch/users/&user;/&release;/&name;/&date;/&bnb;/&version;</outdir>
