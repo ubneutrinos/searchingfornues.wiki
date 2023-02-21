@@ -1,5 +1,21 @@
 Here is an example XML file to produce PeLEE NTuples:
 
+PeLEE NTuples are produced using input Pandora Reco2 files. The XML described in this page is an example showing how to use such Reco2 to produce PeLEE NTuples, general guidance on input parameters needed for the submission, and specifics related to the processing of on-beam, off-beam, and overlay samples from different runs.
+
+### Differences between data (on- and off-beam) and overlay:
+Processing overlay NTuples requires, in addition to a fhicl-file which is responsible for running the code used to generate the NTuple output itself, a sequence of fhicl files used to produce "on-the-fly" GENIE, flux, and G4 variations necessary for assessing systematic uncertainties. This sequence of fhicl-files (which start with `run_eventweight_microboone`, are somewhat computationally intensive, in part as a consequence of the need to set up the GENIE universes. As a result, your overlay NTuples will likely take longer to generate, and be larger in file-size. The final fhicl-file in the chain for overlay is also tailored to simulation samples, as it turns on fhicl-parameters that allow to access and store truth information that is otherwise unavailable for data.
+
+### Differences for Runs 1-2 and Runs 3+.
+Because the Cosmic Ray Tagger (CRT) became available only in the middle of MicroBooNE's Run3, variables associated to it which may be of use in an analysis are available only for a subset of the MicroBooNE dataset. To account for this, two workflows exist for producing NTuples for periods with and without CRT information available, respectively. In the PeLEE framework, fhicl files mark this transition by being labeled as "Run1" and "Run3". From a practical point of view, any time one is processing data before the CRT was available (Runs 1, 2, and 3 epoch F) fhicl-files which contain the string "Run1" should be used. If one is processing fhicl-files from Run 3 epoch G and beyond, fhicl-files which contain the string "Run3" should be used. 
+
+### Summary of which fhicl-file to use for what sample:
+1. overlay Runs 1, 2, and 3 epoch F: `run_neutrinoselectionfilter_run1_overlay_cc0pinp.fcl`
+2. overlay Runs 3 epoch G and beyond: `run_neutrinoselectionfilter_run3_overlay_cc0pinp.fcl`
+3. on-beam Runs 1, 2, and 3 epoch F: `run_neutrinoselectionfilter_run1_data_cc0pinp.fcl`
+4. on-beam Runs 3 epoch G and beyond: `run_neutrinoselectionfilter_run3_dataOFF_cc0pinp.fcl`
+5. off-beam Runs 1, 2, and 3 epoch F: `run_neutrinoselectionfilter_run1_data_cc0pinp.fcl` (note: same as for on-beam!)
+6. off-beam Runs 3 epoch G and beyond: `run_neutrinoselectionfilter_run3_dataOFF_cc0pinp.fcl`
+
 Project setup:
 
 NOTE. You will need to change the following fields [currently using `XXXXXX` as placeholder]:
@@ -69,7 +85,6 @@ Overlay:
     <fcl>run_eventweight_microboone_sep24_extragenieall_2.fcl</fcl>
     <fcl>run_eventweight_microboone_sep24_extragenieall_3.fcl</fcl>
     <fcl>run_eventweight_microboone_sep24_extragenieall_4.fcl</fcl>
-    <!--<fcl>run_neutrinoselectionfilter_run3_overlay_cc0pinp_GenieKnobs.fcl</fcl>-->
     <fcl>run_neutrinoselectionfilter_run3_overlay_cc0pinp.fcl</fcl>
     <outdir>/pnfs/uboone/scratch/users/&user;/&release;/&name;/&date;/&overlay;/&version;</outdir>
     <logdir>/pnfs/uboone/scratch/users/&user;/&release;/&name;/&date;/&overlay;/&version;</logdir>
