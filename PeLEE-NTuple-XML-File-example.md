@@ -1,3 +1,5 @@
+Author and contact: David Caratelli
+
 Here is an example XML file to produce PeLEE NTuples:
 
 PeLEE NTuples are produced using input Pandora Reco2 files. The XML described in this page is an example showing how to use such Reco2 to produce PeLEE NTuples, general guidance on input parameters needed for the submission, and specifics related to the processing of on-beam, off-beam, and overlay samples from different runs.
@@ -21,7 +23,14 @@ The block of code below shows the general XML setup I use for my PeLEE NTuple pr
 * `release`: this should match the release you are using (e.g. in your uboonecode tarball)
 * `date`: I use this to better keep track of what jobs have been submitted when. This is used to determine the output folder where output NTuples are stored. Not a necessary feature, and you may modify the xml file to better match your bookkeeping preferences.
 * `user`: your GPVM username.
-* 
+* The keywords `bnb`, `ext`, and `overlay` below are used for convenience to specify a SAM dataset to be processed. You need to specify the SAM definition that you care about producing NTuples for.
+* `version`: this is another bookkeeping variable. I use it to specify the path where output NTuples should go, so that in case I need to resubmit jobs in short succession I can keep track of what is what. Your preference for keeping track of submissions may differ.
+* For each submission, the # of jobs should be calculated to match the total files in the SAM definition divided by the files-per-job specified (I use 10).
+
+General notes:
+* I find that specifying 2000 MB of memory is sufficient to process NTuples. This greatly increases the availability of grid nodes and means you will get your files faster!
+* I tend to stick to 10 input files per job, though this is an empirical assessment and you may try to further tune this parameter.
+* A very important note is that this XML is not set up to perform checks on the output, store the output NTuples in a SAM definition, or any other post-processing validations/checks. If you have suggestions for modifications to include such steps please let me know.
 
 ```
 <?xml version="1.0"?>
@@ -41,7 +50,7 @@ The block of code below shows the general XML setup I use for my PeLEE NTuple pr
 <!ENTITY bnb     "bnb_on_run4a_reco2_v08_00_00_63_POT_DEBUG_run4a_reco2_beam_good" >
 <!ENTITY ext     "bnb_run4a_ext_reco2_v08_00_00_63_run4a_reco2_all" >
 
-<!ENTITY version   "v03" >
+<!ENTITY version   "XXXXXX" >
 
 ]>
 
@@ -71,8 +80,8 @@ The block of code below shows the general XML setup I use for my PeLEE NTuple pr
 
 The examples below show what setup is used to produce overlay (of any type, e.g. generic MC, dirt, nue intrinsic, etc...), on-beam, and off-beam NTuples. These are, as an example, using Run4 data/overlay. Note that the XML references the samples as defined in the block of code above (see "ENTITY").
 
-Overlay:
-
+###Overlay:
+The overlay XML has several fhicl-files in the fhicl chain used to generate universes for assessing systematics, as described above. 
 ```
   <stage name="overlay">
     <inputdef>&overlay;</inputdef>
@@ -100,7 +109,7 @@ Overlay:
   </stage>
 ```
 
-on-beam (BNB):
+### on-beam (BNB):
 
 ```
   <stage name="bnb">
@@ -115,7 +124,7 @@ on-beam (BNB):
     <check>0</check>
     <memory>2000</memory>
     <disk>20GB</disk>
-    <numjobs>1900</numjobs>
+    <numjobs>XXXXXX</numjobs>
     <maxfilesperjob>10</maxfilesperjob>
     <schema>gsiftp</schema> <!-- Herb's work-around -->
     <jobsub>--expected-lifetime=24h --append_condor_requirements='(TARGET.HAS_CVMFS_uboone_opensciencegrid_org==true)' -e XRD_CONNECTIONRETRY=32 -e XRD_REDIRECTLIMIT=2\
@@ -124,7 +133,7 @@ on-beam (BNB):
   </stage>
 ```
 
-off-beam (BNB):
+### off-beam (BNB):
 
 ```
   <stage name="ext">
@@ -139,11 +148,26 @@ off-beam (BNB):
     <check>0</check>
     <memory>2000</memory>
     <disk>20GB</disk>
-    <numjobs>3200</numjobs>
+    <numjobs>XXXXXX</numjobs>
     <maxfilesperjob>10</maxfilesperjob>
     <schema>gsiftp</schema> <!-- Herb's work-around -->
     <jobsub>--expected-lifetime=24h --append_condor_requirements='(TARGET.HAS_CVMFS_uboone_opensciencegrid_org==true)' -e XRD_CONNECTIONRETRY=32 -e XRD_REDIRECTLIMIT=2\
 55 -e XRD_REQUESTTIMEOUT=3600 </jobsub>
     <jobsub_start>--expected-lifetime=24h --append_condor_requirements='(TARGET.HAS_CVMFS_uboone_opensciencegrid_org==true)'</jobsub_start>
   </stage>
+```
+
+### Final syntax
+You may add as many stages as you want for different campaigns. Finally, you will need to close the XML as follows.
+
+```
+  <!-- file type -->
+  <filetype>&file_type;</filetype>
+
+  <!-- run type -->
+  <runtype>&run_type;</runtype>
+
+</project>
+
+</job>
 ```
