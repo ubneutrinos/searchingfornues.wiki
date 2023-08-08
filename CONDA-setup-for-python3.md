@@ -16,6 +16,7 @@ conda install -c conda-forge uproot==3.11.6
 conda install dask-core
 conda install -c conda-forge xgboost
 conda install -c conda-forge shap
+conda install uncertainties
 ```
 (specifying the uproot version was found to be necessary by Daniel Carber, working on ubuntu v18.04)
 
