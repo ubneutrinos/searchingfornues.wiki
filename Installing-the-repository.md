@@ -21,7 +21,6 @@ cd ubana/ubana
 rm -rf searchingfornues
 git clone https://github.com/ubneutrinos/searchingfornues #or git@github.com:ubneutrinos/searchingfornues.git
 cd searchingfornues/
-git checkout -b v30genie -t origin/v30genie
 cd $MRB_TOP/srcs
 cd $MRB_BUILDDIR
 mrbsetenv
