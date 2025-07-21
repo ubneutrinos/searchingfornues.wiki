@@ -57,3 +57,17 @@ In my case it did not checkout the correct versions of some packages so I had to
 conda install -c conda-forge uproot==3.11.6
 conda install -c conda-forge pandas==1.0.5
 ```
+
+072125: Setup for MCC10 (David C.)
+
+```
+conda create -n MCC10 python=3.9
+conda activate MCC10
+conda install scipy
+conda install scikit-learn
+conda install jupyter
+conda install pandas==1.3.5
+conda install matplotlib
+conda install -c conda-forge uproot==4.3.7
+conda install packaging
+```
